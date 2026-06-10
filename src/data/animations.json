@@ -1,0 +1,43 @@
+{
+  "_comment": "Frame ids reference public/sprites/frames/*.png via frames.json. States marked placeholder:true have NO source frames in the provided sheets (run/walk/dash/hurt cycles were never drawn) and are mapped to the closest existing pose — translation/flip only, never distortion. Supply real sheets and edit this file to upgrade them.",
+  "yusuke": {
+    "states": {
+      "idle":        { "frames": ["yusuke_gun_0"], "fps": 2, "mode": "loop" },
+      "run":         { "frames": ["yusuke_run_0", "yusuke_run_1", "yusuke_run_2"], "fps": 10, "mode": "loop", "generated": true },
+      "jump":        { "frames": ["yusuke_kick_0"], "fps": 10, "mode": "once" },
+      "fall":        { "frames": ["yusuke_kick_5"], "fps": 8, "mode": "loop" },
+      "land":        { "frames": ["yusuke_kick_6"], "fps": 12, "mode": "onceThen", "next": "idle" },
+      "dash":        { "frames": ["yusuke_dash_0"], "fps": 10, "mode": "loop", "generated": true },
+      "attack1":     { "frames": ["yusuke_punch_1", "yusuke_punch_2"], "fps": 16, "mode": "once" },
+      "attack2":     { "frames": ["yusuke_punch_3", "yusuke_punch_4"], "fps": 16, "mode": "once" },
+      "attack3":     { "frames": ["yusuke_punch_5", "yusuke_punch_6", "yusuke_punch_7"], "fps": 14, "mode": "once" },
+      "plunge":      { "frames": ["yusuke_kick_2", "yusuke_kick_3"], "fps": 14, "mode": "once" },
+      "hurt":        { "frames": ["yusuke_gun_7"], "fps": 4, "mode": "once", "placeholder": true },
+      "spiritGun":   { "frames": ["yusuke_gun_1", "yusuke_gun_2", "yusuke_gun_4"], "fps": 11, "mode": "once" },
+      "shotgun":     { "frames": ["yusuke_gun_1", "yusuke_gun_2", "yusuke_gun_5"], "fps": 12, "mode": "once" },
+      "spiritWave_charge": { "frames": ["yusuke_charge_0"], "fps": 8, "mode": "loop", "generated": true },
+      "spiritWave_fire":   { "frames": ["yusuke_gun_6"], "fps": 3, "mode": "once" },
+      "swap_in":     { "frames": ["yusuke_charge_0"], "fps": 6, "mode": "once", "generated": true }
+    }
+  },
+  "inuyasha": {
+    "states": {
+      "idle":        { "frames": ["inu_idle_0", "inu_idle_1", "inu_idle_2", "inu_idle_3"], "fps": 6, "mode": "loop" },
+      "run":         { "frames": ["inu_fin_1"], "fps": 8, "mode": "loop", "placeholder": true, "bob": true },
+      "jump":        { "frames": ["inu_fin_2"], "fps": 10, "mode": "once" },
+      "fall":        { "frames": ["inu_fin_2"], "fps": 8, "mode": "loop", "placeholder": true },
+      "land":        { "frames": ["inu_after_0"], "fps": 12, "mode": "onceThen", "next": "idle" },
+      "dash":        { "frames": ["inu_dash_0"], "fps": 10, "mode": "loop", "generated": true },
+      "attack1":     { "frames": ["inu_unsheath_1", "inu_unsheath_2"], "fps": 15, "mode": "once" },
+      "attack2":     { "frames": ["inu_wsv_1", "inu_wsv_2", "inu_wsv_4"], "fps": 15, "mode": "once" },
+      "attack3":     { "frames": ["inu_wsh_1", "inu_wsh_2", "inu_wsh_3"], "fps": 13, "mode": "once" },
+      "plunge":      { "frames": ["inu_fin_3"], "fps": 10, "mode": "once" },
+      "hurt":        { "frames": ["inu_after_2"], "fps": 4, "mode": "once", "placeholder": true },
+      "windScar":    { "frames": ["inu_wsv_2", "inu_wsv_4", "inu_wsv_5"], "fps": 12, "mode": "once" },
+      "ironReaver":  { "frames": ["inu_fin_1", "inu_fin_3"], "fps": 14, "mode": "once" },
+      "backlash_guard":   { "frames": ["inu_unsheath_3"], "fps": 6, "mode": "loop" },
+      "backlash_counter": { "frames": ["inu_wsh_4"], "fps": 5, "mode": "once" },
+      "swap_in":     { "frames": ["inu_unsheath_3"], "fps": 6, "mode": "once" }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": "STAGE 01 — DOWNTOWN JAPAN",
+  "length": 6600,
+  "height": 1300,
+  "groundY": 1180,
+  "playerStart": { "x": 180, "y": 1180 },
+
+  "platforms": [
+    { "x": 0, "y": 1180, "w": 6600, "h": 120, "kind": "street" },
+
+    { "x": 760, "y": 1120, "w": 70, "h": 60, "kind": "crate" },
+    { "x": 1560, "y": 1100, "w": 80, "h": 80, "kind": "crate" },
+
+    { "x": 1850, "y": 1040, "w": 150, "h": 14, "kind": "ledge", "oneWay": true },
+    { "x": 2080, "y": 920, "w": 140, "h": 14, "kind": "ledge", "oneWay": true },
+    { "x": 1900, "y": 800, "w": 130, "h": 14, "kind": "ledge", "oneWay": true },
+    { "x": 2150, "y": 690, "w": 150, "h": 14, "kind": "ledge", "oneWay": true },
+    { "x": 2420, "y": 770, "w": 140, "h": 14, "kind": "ledge", "oneWay": true },
+    { "x": 2680, "y": 700, "w": 160, "h": 14, "kind": "ledge", "oneWay": true },
+
+    { "x": 2950, "y": 700, "w": 510, "h": 480, "kind": "building" },
+    { "x": 3560, "y": 660, "w": 490, "h": 520, "kind": "building" },
+    { "x": 4330, "y": 700, "w": 370, "h": 480, "kind": "building" },
+
+    { "x": 3470, "y": 900, "w": 80, "h": 12, "kind": "ledge", "oneWay": true },
+    { "x": 3480, "y": 1080, "w": 70, "h": 12, "kind": "ledge", "oneWay": true },
+
+    { "x": 4720, "y": 880, "w": 130, "h": 14, "kind": "ledge", "oneWay": true },
+    { "x": 4850, "y": 1040, "w": 130, "h": 14, "kind": "ledge", "oneWay": true },
+
+    { "x": 5250, "y": 1000, "w": 130, "h": 14, "kind": "ledge", "oneWay": true },
+    { "x": 5520, "y": 1000, "w": 130, "h": 14, "kind": "ledge", "oneWay": true }
+  ],
+
+  "movers": [
+    {
+      "kind": "neonsign", "w": 150, "h": 16, "oneWay": true,
+      "x0": 4070, "x1": 4220, "y0": 640, "y1": 640, "period": 3.2,
+      "label": "ラーメン"
+    }
+  ],
+
+  "zones": [
+    {
+      "name": "STREET ENTRY", "x0": 0, "x1": 1700,
+      "gate": { "x": 1660, "y": 1180, "w": 26, "h": 220 },
+      "enemies": [
+        { "type": "thug", "x": 620, "y": 1180 },
+        { "type": "thug", "x": 1120, "y": 1180 }
+      ]
+    },
+    {
+      "name": "ALLEYWAY", "x0": 1700, "x1": 2950, "gate": null,
+      "enemies": [
+        { "type": "thug", "x": 1980, "y": 1180 },
+        { "type": "thug", "x": 2480, "y": 1180 },
+        { "type": "jumper", "x": 2220, "y": 690 }
+      ]
+    },
+    {
+      "name": "ROOFTOP RUN", "x0": 2950, "x1": 4700, "gate": null,
+      "enemies": [
+        { "type": "jumper", "x": 3780, "y": 660 }
+      ]
+    },
+    {
+      "name": "FINAL STREET", "x0": 4700, "x1": 6600,
+      "bossArena": { "x0": 5020, "x1": 5880 },
+      "enemies": [
+        { "type": "brawler", "x": 5450, "y": 1180, "boss": true }
+      ]
+    }
+  ],
+
+  "collectibles": [
+    { "type": "spLarge", "x": 200, "y": 760 },
+    { "type": "spLarge", "x": 1600, "y": 1020 },
+    { "type": "spLarge", "x": 1930, "y": 640 },
+    { "type": "spLarge", "x": 3510, "y": 560 },
+    { "type": "spLarge", "x": 4145, "y": 460 },
+    { "type": "spLarge", "x": 3800, "y": 1130 },
+    { "type": "spLarge", "x": 5450, "y": 860 },
+    { "type": "spLarge", "x": 6500, "y": 1130 },
+
+    { "type": "health", "x": 795, "y": 1080 },
+    { "type": "health", "x": 2480, "y": 720 },
+    { "type": "health", "x": 4910, "y": 990 },
+
+    { "type": "spSmall", "x": 350, "y": 1130 },
+    { "type": "spSmall", "x": 420, "y": 1130 },
+    { "type": "spSmall", "x": 490, "y": 1130 },
+    { "type": "spSmall", "x": 2155, "y": 870 },
+    { "type": "spSmall", "x": 2230, "y": 640 },
+    { "type": "spSmall", "x": 3100, "y": 650 },
+    { "type": "spSmall", "x": 3300, "y": 650 },
+    { "type": "spSmall", "x": 3700, "y": 610 },
+    { "type": "spSmall", "x": 3900, "y": 610 },
+    { "type": "spSmall", "x": 4500, "y": 650 },
+    { "type": "spSmall", "x": 6000, "y": 1130 },
+    { "type": "spSmall", "x": 6100, "y": 1130 }
+  ],
+
+  "lamps": [
+    { "x": 320, "flicker": false },
+    { "x": 980, "flicker": true },
+    { "x": 1500, "flicker": false },
+    { "x": 2050, "flicker": false },
+    { "x": 2600, "flicker": true },
+    { "x": 4880, "flicker": false },
+    { "x": 5450, "flicker": false },
+    { "x": 6050, "flicker": true }
+  ],
+
+  "neons": [
+    { "x": 700, "y": 980, "w": 170, "h": 56, "text": "ラーメン", "color": "#ff4f9e" },
+    { "x": 1320, "y": 930, "w": 130, "h": 50, "text": "BAR", "color": "#46d6ff" },
+    { "x": 2300, "y": 1010, "w": 160, "h": 52, "text": "居酒屋", "color": "#ffae2a" },
+    { "x": 3050, "y": 560, "w": 190, "h": 54, "text": "KARAOKE", "color": "#ff5cf0" },
+    { "x": 3760, "y": 520, "w": 150, "h": 52, "text": "ゲーム", "color": "#4aff8e" },
+    { "x": 5150, "y": 960, "w": 150, "h": 52, "text": "HOTEL", "color": "#ff6a4a" },
+    { "x": 5700, "y": 980, "w": 170, "h": 52, "text": "カラオケ", "color": "#9d6bff" }
+  ],
+
+  "portal": { "x": 6300, "y": 1180 }
+}

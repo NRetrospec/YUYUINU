@@ -1,0 +1,15 @@
+{
+  "name": "spirit-crossover",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Yusuke × Inuyasha — HTML5 Canvas beat-em-up platformer (vanilla ES modules, no build step)",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve . -l 8077",
+    "test": "node scripts/smoke_test.mjs 8077",
+    "test:deep": "node scripts/deep_test.mjs 8077"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}
